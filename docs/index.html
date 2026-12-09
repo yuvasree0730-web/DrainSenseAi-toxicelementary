@@ -7,7 +7,7 @@
 <p class="note">DrainSense AI educational prototype · MQ-4 and MQ-135 outputs are raw ADC responses. Threshold alerts are configurable prototype indicators, not certified toxic-gas alarms. Do not use this system to decide whether a drainage or confined space is safe.</p></main>
 <script>
 // IMPORTANT: replace this with your Render service base URL, without a trailing slash.
-const API_BASE = "http://localhost:8081";
+const API_BASE = "https://drainsenseai-toxicelementary.onrender.com";
 const $=id=>document.getElementById(id);let historyData=[];
 const url=path=>(API_BASE.replace(/\/$/,"")+path);
 function fmt(t){return t?new Date(Number(t)).toLocaleString():"—"}
